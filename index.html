@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plate Nine Barbell Club</title>
+  <meta name="description" content="Small coached strength classes in Indiranagar, Bengaluru. Learn to lift it properly.">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&family=Khand:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+  <script type="module" src="three-hero.js"></script>
+  <script type="module" src="three-bar.js"></script>
+</head>
+<body id="top">
+
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a class="nav__brand" href="#top">Plate Nine</a>
+      <nav class="nav__menu" aria-label="Main">
+        <a class="nav__link" href="#classes">Classes</a>
+        <a class="nav__link" href="#coaches">Coaches</a>
+        <a class="nav__link" href="#prices">Prices</a>
+      </nav>
+      <button type="button" class="btn btn-action nav__cta" data-book>Book a session</button>
+    </div>
+    <div class="nav__progress" aria-hidden="true"></div>
+  </header>
+
+  <main>
+
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <h1 id="hero-title">Learn to lift it properly.</h1>
+        <p class="hero__lede">Small coached classes for people starting from zero.</p>
+        <button type="button" class="btn btn-action btn--big" data-book>Book a free session</button>
+      </div>
+      <div class="hero__media">
+        <div class="hero__fallback" aria-hidden="true"><span>9</span></div>
+      </div>
+      <canvas class="hero__canvas" data-hero-canvas aria-hidden="true"></canvas>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>Plate Nine Barbell Club</span>
+        <span>Indiranagar, Bengaluru</span>
+        <span>Small coached classes</span>
+        <span>Plate Nine Barbell Club</span>
+        <span>Indiranagar, Bengaluru</span>
+        <span>Small coached classes</span>
+      </div>
+    </div>
+
+    <section class="band band--deep" id="load" aria-labelledby="load-title">
+      <div class="wrap">
+        <h2 id="load-title" data-rv>Load the bar</h2>
+
+        <p class="total" data-rv>
+          <span class="sr-only">Total on the bar: </span><span class="total__value" aria-live="polite" aria-atomic="true"><span data-total>20</span> <span class="total__unit">kg</span></span>
+        </p>
+
+        <div class="bar" data-bar data-rv role="img" aria-label="Barbell loaded to 20 kg">
+          <canvas class="bar__canvas" data-bar-canvas aria-hidden="true"></canvas>
+          <div class="sleeve sleeve--left">
+            <div class="plates" data-plates="left"></div>
+          </div>
+          <div class="shaft"></div>
+          <div class="sleeve sleeve--right">
+            <div class="plates" data-plates="right"></div>
+          </div>
+        </div>
+
+        <div class="loader__controls" data-rv>
+          <div class="plate-picker" role="group" aria-label="Add a pair of plates">
+            <button type="button" class="plate-btn" data-add="25"><span class="swatch swatch--25" aria-hidden="true"></span><span class="plate-btn__label">25 kg</span></button>
+            <button type="button" class="plate-btn" data-add="20"><span class="swatch swatch--20" aria-hidden="true"></span><span class="plate-btn__label">20 kg</span></button>
+            <button type="button" class="plate-btn" data-add="15"><span class="swatch swatch--15" aria-hidden="true"></span><span class="plate-btn__label">15 kg</span></button>
+            <button type="button" class="plate-btn" data-add="10"><span class="swatch swatch--10" aria-hidden="true"></span><span class="plate-btn__label">10 kg</span></button>
+            <button type="button" class="plate-btn" data-add="5"><span class="swatch swatch--5" aria-hidden="true"></span><span class="plate-btn__label">5 kg</span></button>
+          </div>
+          <div class="bar-actions" role="group" aria-label="Remove plates">
+            <button type="button" class="btn btn-light" data-remove disabled>Take one off</button>
+            <button type="button" class="btn btn-light" data-empty disabled>Empty the bar</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="classes" aria-labelledby="classes-title">
+      <div class="wrap">
+        <h2 id="classes-title" data-rv>Your first four weeks</h2>
+        <ol class="weeks">
+          <li data-rv><span class="weeks__label">Week 1</span><span class="weeks__step">the squat.</span></li>
+          <li data-rv><span class="weeks__label">Week 2</span><span class="weeks__step">the press.</span></li>
+          <li data-rv><span class="weeks__label">Week 3</span><span class="weeks__step">the deadlift.</span></li>
+          <li data-rv><span class="weeks__label">Week 4</span><span class="weeks__step">put them together.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="band band--deep" id="when" aria-labelledby="when-title">
+      <div class="wrap">
+        <h2 id="when-title" data-rv>When we train</h2>
+
+        <div class="day-tabs" role="group" aria-label="Pick a day">
+          <button type="button" class="day-tab" data-day-tab="mon" aria-pressed="true" aria-controls="timetable">Mon</button>
+          <button type="button" class="day-tab" data-day-tab="tue" aria-pressed="false" aria-controls="timetable">Tue</button>
+          <button type="button" class="day-tab" data-day-tab="wed" aria-pressed="false" aria-controls="timetable">Wed</button>
+          <button type="button" class="day-tab" data-day-tab="thu" aria-pressed="false" aria-controls="timetable">Thu</button>
+          <button type="button" class="day-tab" data-day-tab="fri" aria-pressed="false" aria-controls="timetable">Fri</button>
+          <button type="button" class="day-tab" data-day-tab="sat" aria-pressed="false" aria-controls="timetable">Sat</button>
+          <button type="button" class="day-tab" data-day-tab="sun" aria-pressed="false" aria-controls="timetable">Sun</button>
+        </div>
+
+        <div class="timetable-wrap" data-rv>
+          <table class="timetable" id="timetable">
+            <thead>
+              <tr>
+                <th scope="col"><span class="sr-only">Time</span></th>
+                <th scope="col" data-col="mon">Mon</th>
+                <th scope="col" data-col="tue">Tue</th>
+                <th scope="col" data-col="wed">Wed</th>
+                <th scope="col" data-col="thu">Thu</th>
+                <th scope="col" data-col="fri">Fri</th>
+                <th scope="col" data-col="sat">Sat</th>
+                <th scope="col" data-col="sun">Sun</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">6 am</th>
+                <td data-col="mon">Foundations</td>
+                <td data-col="tue">Strength</td>
+                <td data-col="wed">Foundations</td>
+                <td data-col="thu">Strength</td>
+                <td data-col="fri">Foundations</td>
+                <td data-col="sat">Open floor</td>
+                <td data-col="sun">Open floor</td>
+              </tr>
+              <tr>
+                <th scope="row">7 am</th>
+                <td data-col="mon">Strength</td>
+                <td data-col="tue">Open floor</td>
+                <td data-col="wed">Strength</td>
+                <td data-col="thu">Open floor</td>
+                <td data-col="fri">Strength</td>
+                <td data-col="sat">Foundations</td>
+                <td data-col="sun">Open floor</td>
+              </tr>
+              <tr>
+                <th scope="row">6 pm</th>
+                <td data-col="mon">Foundations</td>
+                <td data-col="tue">Foundations</td>
+                <td data-col="wed">Strength</td>
+                <td data-col="thu">Foundations</td>
+                <td data-col="fri">Open floor</td>
+                <td data-col="sat">Strength</td>
+                <td data-col="sun">Foundations</td>
+              </tr>
+              <tr>
+                <th scope="row">8 pm</th>
+                <td data-col="mon">Open floor</td>
+                <td data-col="tue">Strength</td>
+                <td data-col="wed">Open floor</td>
+                <td data-col="thu">Strength</td>
+                <td data-col="fri">Open floor</td>
+                <td data-col="sat">Open floor</td>
+                <td data-col="sun">Open floor</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="coaches" aria-labelledby="coaches-title">
+      <div class="wrap">
+        <h2 id="coaches-title" data-rv>Two coaches, eight per class</h2>
+        <div class="coaches">
+          <figure class="coach" data-rv>
+            <div class="coach__frame" data-tilt>
+              <img src="assets/coach.webp" width="1200" height="800" loading="lazy" decoding="async" alt="A coach in a plain dark blue t-shirt stands with arms crossed on the gym floor, chalk on his hands.">
+            </div>
+            <figcaption>A coach watches your setup, your back and your speed on every rep.</figcaption>
+          </figure>
+          <figure class="coach" data-rv>
+            <div class="coach__frame" data-tilt>
+              <img src="assets/floor.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Rows of squat racks and stacks of blue bumper plates on a strength gym floor.">
+            </div>
+            <figcaption>Eight people per class, so you get room to rest, ask and try again.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--deep" id="prices" aria-labelledby="prices-title">
+      <div class="wrap">
+        <h2 id="prices-title" data-rv>Pay monthly, leave anytime</h2>
+        <div class="prices">
+          <div class="price" data-rv>
+            <p class="price__name">Foundations</p>
+            <p class="price__figure"><span class="price__amount"><span class="price__rupee">₹</span>3,500</span> <span class="price__per">a month</span></p>
+          </div>
+          <div class="price" data-rv>
+            <p class="price__name">Full membership</p>
+            <p class="price__figure"><span class="price__amount"><span class="price__rupee">₹</span>5,000</span> <span class="price__per">a month</span></p>
+          </div>
+        </div>
+        <button type="button" class="btn btn-action btn--big prices__cta" data-book data-rv>Book a free session</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p class="footer__mark" data-rv aria-hidden="true">Plate Nine<span></span></p>
+      <div class="footer__row" data-rv>
+        <p>Indiranagar, Bengaluru</p>
+        <p>6 am to 10 pm</p>
+      </div>
+      <p class="footer__demo" data-rv>A demo website by BLACKMAN, <a href="https://blackman.in">blackman.in</a>. Names, prices and details are examples.</p>
+    </div>
+  </footer>
+
+  <dialog class="booking" id="booking" aria-labelledby="booking-title">
+    <div class="booking__inner">
+      <h2 id="booking-title">Book a free session</h2>
+      <form class="booking__form" id="booking-form" novalidate>
+        <div class="field">
+          <label for="bk-name">Your name</label>
+          <input id="bk-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="bk-phone">Phone number</label>
+          <input id="bk-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+        </div>
+        <button type="submit" class="btn btn-action">Book a free session</button>
+        <p class="booking__status" id="booking-status" role="status" aria-live="polite"></p>
+      </form>
+      <p class="booking__demo">This is a demo website. Nothing is sent.</p>
+      <button type="button" class="btn btn-light" data-close>Close</button>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+  <script src="motion.js"></script>
+</body>
+</html>
